@@ -1,6 +1,6 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "url": "https://github.com/modytoo7/salestaxapp/releases/latest/download/SalesTaxApp.exe",
-  "sha256": "87fb4edbc31f52e72690d4a4195b24ab89416b7a0132ca1b0bef85249f3a8134",
-  "release_notes": "إصدار جديد من نظام ترصيد المبيعات والضريبة"
+  "sha256": "20ea7fa157afbd789e05ec2d608270eca11e11694226794738d42cbde768f53b",
+  "release_notes": "تحديثات في الضريبة و قائمة الاكواد ومعالجة اخطاء إصدار جديد من نظام ترصيد المبيعات والضريبة"
 }
